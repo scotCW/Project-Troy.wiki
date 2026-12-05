@@ -12,7 +12,7 @@ Until Troy is on the App Store, you install it from Xcode. The Apple TV and the 
 
 1. Open `Troy.xcodeproj` and select the **Troy** target.
 2. Under **Signing & Capabilities**, choose your **Team**. A free Apple ID works.
-3. If Xcode says the bundle identifier is taken, change `io.github.scotcw.troy` to something unique to you, such as `com.yourname.troy`.
+3. If Xcode says the bundle identifier is taken, change `app.troy-tv` to something unique to you, such as `com.yourname.troy`.
 
 ## 3. Install
 
